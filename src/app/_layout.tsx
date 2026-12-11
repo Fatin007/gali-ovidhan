@@ -13,6 +13,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { dailyId } from "../daily";
 import { settings, usePref } from "../prefs";
 import { font, useTheme } from "../theme";
+import { AppTabBar } from "../TabBar";
 import { Toaster } from "../toast";
 
 /** Opens today's word when the user taps the daily reminder (also on a cold start from the notification). */
@@ -79,10 +80,12 @@ export default function RootLayout() {
               headerStyle: { backgroundColor: c.bg },
               headerTintColor: c.text,
               contentStyle: { backgroundColor: c.bg },
+              animation: "ios_from_right", // slide in from the right (Android's default is a zoom)
             }}>
               <Stack.Screen name="(tabs)" options={{ headerShown: false, title: "গালি অভিধান" }} />
               <Stack.Screen name="word/[id]" options={{ title: "" }} />
             </Stack>
+            <AppTabBar />
             <DailyTap />
           </SQLiteProvider>
         </Suspense>

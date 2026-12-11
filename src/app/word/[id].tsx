@@ -77,7 +77,7 @@ export default function WordDetail() {
   };
 
   return (
-    <SafeAreaView className="flex-1 bg-bg" edges={["bottom", "left", "right"]}>
+    <SafeAreaView className="flex-1 bg-bg" edges={["left", "right"]}>
       <Stack.Screen options={{
         title: "", // the word is the page's hero title below
         headerShadowVisible: false,
