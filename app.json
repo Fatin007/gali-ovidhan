@@ -2,7 +2,7 @@
   "expo": {
     "name": "গালি অভিধান",
     "slug": "gali-ovidhan",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -17,7 +17,8 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.galiovidhan.app"
+      "package": "com.galiovidhan.app",
+      "versionCode": 2
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -26,7 +27,19 @@
       "expo-router",
       "expo-sqlite",
       "expo-font",
-      "expo-sharing"
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#C8102E",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#C8102E"
+          }
+        }
+      ]
     ],
     "scheme": "galiovidhan"
   }
