@@ -4,6 +4,10 @@ An offline dictionary of Bangla slang, swear words and regional words. Over 4,30
 
 > ⚠️ **Adults only (18+).** This app contains vulgar and offensive language. It was made to document the Bangla language and its folk culture, not to insult anyone.
 
+## Download
+
+**[⬇️ Download the APK (Android)](https://github.com/Fatin007/gali-ovidhan/releases/latest/download/gali-ovidhan-v1.0.0.apk)** (about 72 MB). Open the file on your phone and allow installing from this source if asked. All versions are on the [Releases page](https://github.com/Fatin007/gali-ovidhan/releases).
+
 | Home | Search | Word page | Settings |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/home.png" width="200" alt="Home screen"> | <img src="docs/screenshots/search.png" width="200" alt="Searching chudanir in Banglish"> | <img src="docs/screenshots/word.png" width="200" alt="Word page for চুদানির পোয়া"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings"> |
