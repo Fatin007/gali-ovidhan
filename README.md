@@ -1,43 +1,43 @@
-# গালি অভিধান
+# Gali Ovidhan (গালি অভিধান)
 
-বাংলা গালি আর আঞ্চলিক শব্দের অফলাইন অভিধান। ৪,৩০০-এর বেশি শব্দ, প্রতিটির অর্থ, অঞ্চল আর উদাহরণ বাক্যসহ।
+An offline dictionary of Bangla slang, swear words and regional words. Over 4,300 words, each with its meaning, region and example sentences.
 
-> ⚠️ **শুধু প্রাপ্তবয়স্কদের (১৮+) জন্য।** এতে অশ্লীল ও আপত্তিকর শব্দ আছে। অ্যাপটি বাংলা ভাষা আর লোকসংস্কৃতি বোঝার জন্য বানানো, কাউকে গালি দেওয়ার জন্য নয়।
+> ⚠️ **Adults only (18+).** This app contains vulgar and offensive language. It was made to document the Bangla language and its folk culture, not to insult anyone.
 
-| হোম | খোঁজা | শব্দের পাতা | সেটিংস |
+| Home | Search | Word page | Settings |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/home.png" width="200" alt="হোম স্ক্রিন"> | <img src="docs/screenshots/search.png" width="200" alt="Banglish-এ chudanir লিখে খোঁজা"> | <img src="docs/screenshots/word.png" width="200" alt="চুদানির পোয়া শব্দের পাতা"> | <img src="docs/screenshots/settings.png" width="200" alt="সেটিংস"> |
+| <img src="docs/screenshots/home.png" width="200" alt="Home screen"> | <img src="docs/screenshots/search.png" width="200" alt="Searching chudanir in Banglish"> | <img src="docs/screenshots/word.png" width="200" alt="Word page for চুদানির পোয়া"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings"> |
 
-## যা যা করা যায়
+## Features
 
-- **খুঁজুন বাংলায় বা Banglish-এ।** `chudanir`, `boka`, `ghagu` লিখলেই হবে। বানান একটু ভুল হলেও খুঁজে পায়।
-- **অঞ্চল ধরে দেখুন।** চট্টগ্রাম, ঢাকা, সিলেট, ময়মনসিংহ, রংপুর, বরিশাল, নোয়াখালীসহ অনেক অঞ্চলের শব্দ আলাদা করে দেখা যায়।
-- **বর্ণ ধরে লাফ দিন।** অ, আ, ক, খ… চাপলেই সেই বর্ণের শব্দে চলে যায়।
-- **একই অর্থের অন্য শব্দ।** প্রতিটি শব্দের পাতায় একই রকম মানে বোঝায় এমন শব্দের তালিকা থাকে।
-- **বুকমার্ক আর সাম্প্রতিক।** পছন্দের শব্দ সেভ করে রাখুন, আগে দেখা শব্দ আবার খুঁজে পান।
-- **আজকের শব্দ।** প্রতিদিন একটা নতুন শব্দ। চাইলে সকাল ৯টায় নোটিফিকেশনও পাবেন।
-- **ছবি হিসেবে শেয়ার।** যেকোনো শব্দ সুন্দর একটা কার্ড বানিয়ে বন্ধুদের পাঠান।
-- **নিজের মতো সাজান।** হালকা, গাঢ় আর কালো থিম, পাঁচটা রং, আর চার মাপের লেখা।
-- **পুরোপুরি অফলাইন।** ইন্টারনেট লাগে না, কোনো বিজ্ঞাপন নেই, কোনো তথ্য কোথাও পাঠানো হয় না।
+- **Search in Bangla or Banglish.** Type `chudanir`, `boka` or `ghagu` and it finds the word, even if the spelling is a little off.
+- **Browse by region.** See words from Chattogram, Dhaka, Sylhet, Mymensingh, Rangpur, Barishal, Noakhali and many more.
+- **Jump by letter.** Tap অ, আ, ক, খ… to go straight to words starting with that letter.
+- **Similar words.** Every word page lists other words with the same meaning.
+- **Bookmarks and history.** Save words you like and find the ones you looked at before.
+- **Word of the day.** A new word every day, with an optional 9 AM notification.
+- **Share as an image.** Turn any word into a neat card and send it to friends.
+- **Make it yours.** Light, dark and black themes, five accent colours and four text sizes.
+- **Fully offline.** No internet needed, no ads, and nothing about you is sent anywhere.
 
-## উৎস
+## Source
 
-শব্দগুলো মূলত আবদুল মান্নান স্বপন সংকলিত **“গালি অভিধান”** বই থেকে নেওয়া। বইটির স্বত্ব সংকলক ও প্রকাশকের।
+Most of the words come from the book **“Gali Ovidhan” (গালি অভিধান)** compiled by Abdul Mannan Swapan. The book's copyright belongs to its compiler and publisher.
 
-এই কারণে **শব্দের ডেটাবেস (`assets/gali.db`) এই রিপোজিটরিতে নেই**, শুধু অ্যাপের কোড আছে।
+For that reason **the word database (`assets/gali.db`) is not included in this repository.** Only the app's code is here.
 
-## ডেভেলপারদের জন্য
+## For developers
 
-Expo (React Native), Expo Router, NativeWind আর expo-sqlite দিয়ে বানানো।
+Built with Expo (React Native), Expo Router, NativeWind and expo-sqlite.
 
 ```bash
 npm install --legacy-peer-deps
-# assets/gali.db ফাইলটি নিজে যোগ করুন (রিপোজিটরিতে নেই)
+# add your own assets/gali.db (not included in this repository)
 npx expo run:android
 ```
 
-ডেটাবেস ছাড়া অ্যাপ চালু হবে না। ডেটাবেসে `entries`, `codes` আর `terms` টেবিল লাগে; কোন কলাম কীভাবে ব্যবহার হয় তা [`src/search.ts`](src/search.ts) আর [`src/app/word/[id].tsx`](src/app/word/[id].tsx) দেখলে বোঝা যাবে।
+The app won't start without the database. It expects `entries`, `codes` and `terms` tables; see [`src/search.ts`](src/search.ts) and [`src/app/word/[id].tsx`](src/app/word/[id].tsx) for how each column is used.
 
-## লাইসেন্স
+## License
 
-অ্যাপের কোড [MIT লাইসেন্সে](LICENSE) © ২০২৬ Mohammad Fatin Nur। শব্দের তালিকা (ডেটাবেস) এই লাইসেন্সের আওতায় নয়।
+The app's code is released under the [MIT License](LICENSE), © 2026 Mohammad Fatin Nur. The word list (database) is not covered by this license.
