@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# dictionary database: built by ../tools/build-db.js, kept private (not open source)
+*.db
