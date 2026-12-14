@@ -8,6 +8,7 @@ import type { IconName } from "./ui";
 
 export const TABS = [
   { name: "index", href: "/", title: "হোম", icon: "home" },
+  { name: "inbox", href: "/inbox", title: "Gali De", icon: "chatbubbles" },
   { name: "recent", href: "/recent", title: "সাম্প্রতিক", icon: "time" },
   { name: "bookmarks", href: "/bookmarks", title: "বুকমার্ক", icon: "bookmark" },
   { name: "settings", href: "/settings", title: "সেটিংস", icon: "settings" },

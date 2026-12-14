@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "গালি অভিধান",
+    "name": "Gali de",
     "slug": "gali-ovidhan",
-    "version": "1.0.1",
+    "version": "1.3.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -18,7 +18,8 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.galiovidhan.app",
-      "versionCode": 2
+      "versionCode": 6,
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -39,7 +40,8 @@
             "backgroundColor": "#C8102E"
           }
         }
-      ]
+      ],
+      "@react-native-google-signin/google-signin"
     ],
     "scheme": "galiovidhan"
   }

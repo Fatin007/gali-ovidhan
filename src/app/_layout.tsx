@@ -21,7 +21,14 @@ function DailyTap() {
   const db = useSQLiteContext();
   const response = Notifications.useLastNotificationResponse();
   useEffect(() => {
-    if (!response?.notification.request.content.data?.daily || response.actionIdentifier !== Notifications.DEFAULT_ACTION_IDENTIFIER) return;
+    if (!response || response.actionIdentifier !== Notifications.DEFAULT_ACTION_IDENTIFIER) return;
+    const data = response.notification.request.content.data;
+    if (data?.type === "anon") { // "new anonymous message" push from the web API
+      Notifications.clearLastNotificationResponseAsync();
+      router.navigate("/inbox");
+      return;
+    }
+    if (!data?.daily) return;
     Notifications.clearLastNotificationResponseAsync(); // so it doesn't reopen on the next launch
     db.getFirstAsync<{ n: number }>("SELECT count(*) AS n FROM entries").then((r) => {
       if (r) router.push({ pathname: "/word/[id]", params: { id: dailyId(r.n) } });
@@ -82,8 +89,9 @@ export default function RootLayout() {
               contentStyle: { backgroundColor: c.bg },
               animation: "ios_from_right", // slide in from the right (Android's default is a zoom)
             }}>
-              <Stack.Screen name="(tabs)" options={{ headerShown: false, title: "গালি অভিধান" }} />
+              <Stack.Screen name="(tabs)" options={{ headerShown: false, title: "Gali de" }} />
               <Stack.Screen name="word/[id]" options={{ title: "" }} />
+              <Stack.Screen name="anon/[id]" options={{ title: "Message" }} />
             </Stack>
             <AppTabBar />
             <DailyTap />

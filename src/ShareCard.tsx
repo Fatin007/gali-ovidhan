@@ -41,7 +41,7 @@ export function ShareCard({ ref, word, tags, meaning, example }: Props) {
             <View className="h-[26px] items-center justify-center rounded-[8px] bg-bg px-[6px]">
               <Text className="font-bn-bold text-[12px] leading-[18px] text-accent">গালি</Text>
             </View>
-            <Text className="font-bn-bold text-[16px] text-onAccent">গালি অভিধান</Text>
+            <Text className="font-bn-bold text-[16px] text-onAccent">Gali de</Text>
           </View>
           <Text className="font-bn text-[12px] text-onAccent">বাংলা গালি ও আঞ্চলিক শব্দ</Text>
         </View>

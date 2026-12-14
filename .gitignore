@@ -30,15 +30,28 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# env files and Firebase config: never commit (only .env.example)
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+*.keystore
+keystore.properties
+
+# release builds
+*.apk
+*.aab
+
+# local tool settings
+.claude/settings.local.json
 
 # typescript
 *.tsbuildinfo
 
 # generated native folders
 /ios
-/android
+# /android is committed on purpose: it holds the versionCode and APK-size settings (see gradle.properties)
 
 # dictionary database: built by ../tools/build-db.js, kept private (not open source)
 *.db

@@ -124,7 +124,7 @@ export default function Settings() {
           <ActionRow icon="bookmark-outline" label="সব বুকমার্ক মুছুন" value={bnDigits(favorites)} danger disabled={favorites === 0}
             onPress={() => confirmDelete("সব বুকমার্ক মুছবেন?", `সেভ করা ${bnDigits(favorites)}টি শব্দ মুছে যাবে। এটি ফেরানো যাবে না।`, "সব মুছুন",
               () => { clearFavorites(); toast("সব বুকমার্ক মুছে ফেলা হয়েছে", "trash"); })} />
-          <Text className="font-bn text-13 text-muted">সব তথ্য শুধু এই ফোনেই থাকে, কোথাও পাঠানো হয় না।</Text>
+          <Text className="font-bn text-13 text-muted">বুকমার্ক আর সাম্প্রতিক তালিকা শুধু এই ফোনেই থাকে, কোথাও পাঠানো হয় না।</Text>
         </Section>
 
         <Section title="অ্যাপ সম্পর্কে">
@@ -133,7 +133,7 @@ export default function Settings() {
           <InfoRow label="মোট শব্দ" value={bnDigits(total)} />
           <Divider />
           <Text className="font-bn text-14 leading-22 text-sub">
-            আবদুল মান্নান স্বপন সংকলিত “গালি অভিধান” বই অবলম্বনে। সম্পূর্ণ অফলাইন, কোনো বিজ্ঞাপন নেই।
+            আবদুল মান্নান স্বপন সংকলিত “গালি অভিধান” বই অবলম্বনে। অভিধান সম্পূর্ণ অফলাইন, কোনো বিজ্ঞাপন নেই।
           </Text>
         </Section>
       </ScrollView>
