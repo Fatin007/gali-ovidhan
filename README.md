@@ -2,11 +2,13 @@
 
 An offline dictionary of Bangla slang, swear words and regional words. Over 4,300 words, each with its meaning, region and example sentences.
 
+Since v1.3 it also has **Gali De**: make your own link, put it on your Instagram story, and friends send you anonymous messages. The send page lives at [gali-de.vercel.app](https://gali-de.vercel.app).
+
 > ⚠️ **Adults only (18+).** This app contains vulgar and offensive language. It was made to document the Bangla language and its folk culture, not to insult anyone.
 
 ## Download
 
-**[⬇️ Download the APK (Android)](https://github.com/Fatin007/gali-ovidhan/releases/latest/download/gali-ovidhan.apk)** (about 72 MB). Open the file on your phone and allow installing from this source if asked. All versions are on the [Releases page](https://github.com/Fatin007/gali-ovidhan/releases).
+**[⬇️ Download the APK (Android)](https://github.com/Fatin007/gali-ovidhan/releases/latest/download/gali-ovidhan.apk)** (about 26 MB). Open the file on your phone and allow installing from this source if asked. All versions are on the [Releases page](https://github.com/Fatin007/gali-ovidhan/releases).
 
 | Home | Search | Word page | Settings |
 |:---:|:---:|:---:|:---:|
